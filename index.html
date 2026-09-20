@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Forma, piattaforma componibile per la formazione personale e professionale">
+  <title>Forma — Learning workspace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Forma, vai alla panoramica">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>forma<small>learning workspace</small></span>
+      </a>
+
+      <nav aria-label="Navigazione principale">
+        <p class="nav-label">Workspace</p>
+        <a href="#dashboard" data-route="dashboard"><span>⌂</span> Panoramica</a>
+        <a href="#library" data-route="library"><span>◇</span> Libreria</a>
+        <a href="#composer" data-route="composer"><span>＋</span> Compositore</a>
+        <a href="#people" data-route="people"><span>♙</span> Persone</a>
+        <p class="nav-label">Gestione</p>
+        <a href="#assignments" data-route="assignments"><span>✓</span> Assegnazioni <b>8</b></a>
+        <a href="#analytics" data-route="analytics"><span>↗</span> Report</a>
+      </nav>
+
+      <div class="sidebar-note">
+        <span class="status-dot"></span>
+        <div><strong>Alpha workspace</strong><small>Dati dimostrativi locali</small></div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="mobile-menu" aria-label="Apri menu">☰</button>
+        <div class="workspace-title">Northstar Academy <span>/ Progettazione</span></div>
+        <div class="top-actions">
+          <button class="icon-button" aria-label="Notifiche">♢<i></i></button>
+          <div class="role-switcher">
+            <div class="avatar">LB</div>
+            <label><small>Agisci come</small><select id="role-select" aria-label="Profilo attivo"></select></label>
+          </div>
+        </div>
+      </header>
+
+      <div id="app" class="content" tabindex="-1"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
